@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #121212;
+  --color-secondary: #717171;
+  --color-neutral: #F5F5F5;
+  --color-background: #FFFFFF;
+  
+  --font-inter: "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  font-family: var(--font-inter);
+}
